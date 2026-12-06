@@ -1,5 +1,11 @@
 <h1 align="center">Hi 👋, I'm Lokmane Souilah</h1>
-
+<p align="center">
+  <img
+    src="./assets/profile.webp"
+    alt="Lokmane Souilah"
+    width="190"
+  />
+</p>
 <h3 align="center">
   Electronics Student | AI Enthusiast
 </h3>
