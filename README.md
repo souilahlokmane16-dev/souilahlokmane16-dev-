@@ -1,39 +1,35 @@
-<h1 align="center">Hi 👋, I'm Lokmane Souilah</h1>
-<p align="center">
-  <img
-    src="./assets/profile.webp"
-    alt="Lokmane Souilah"
-    width="190"
-  />
-</p>
+ <h1 align="center">Hi 👋, I'm Lokmane Souilah</h1>
+
 <h3 align="center">
-  Electronics Student | AI Enthusiast
+  Electronics Student | Artificial Intelligence Enthusiast
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Electronics+Student;Interested+in+Artificial+Intelligence;Learning+Python;Learning+C+Programming;Exploring+Arduino" />
+  <img src="./assets/profile.webp" alt="Lokmane Souilah" width="190" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Electronics+Student;Interested+in+Artificial+Intelligence;Learning+Python+Programming;Learning+C+Programming;Exploring+Arduino+and+Electronics" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hello! My name is Lokmane Souilah.
+Hello! I'm Lokmane Souilah, an Electronics student from Algeria 🇩🇿.
 
-I am an Electronics student from Algeria, passionate about technology and innovation.
+I am passionate about technology, programming, and innovation. 
+I am particularly interested in Artificial Intelligence and its applications in the world of electronics.
 
-I am particularly interested in Artificial Intelligence and its applications in electronics.
+I enjoy learning new technologies and understanding how hardware and software work together.
 
-I enjoy learning programming and exploring how software and hardware work together.
-
-I am currently developing my technical skills and looking forward to gaining more experience through learning and practice.
+My goal is to continuously develop my technical knowledge and build a strong foundation in electronics and programming.
 
 - 🎓 Electronics Student
-- 🇩🇿 Based in Algeria
+- 🇩🇿 From Algeria
 - 🤖 Interested in Artificial Intelligence
-- 🐍 Learning Python
-- 💻 Learning C Programming
-- ⚡ Working with Arduino
+- 💻 Interested in Programming
+- ⚡ Passionate about Electronics
 - 🚀 Always learning and improving
 
 ---
@@ -55,11 +51,25 @@ I am currently developing my technical skills and looking forward to gaining mor
 ## 🎯 Areas of Interest
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Electronics-007ACC?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Programming-00599C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Embedded%20Systems-00979D?style=for-the-badge" />
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Programming-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Embedded_Systems-00979D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Technology-000000?style=for-the-badge&logo=tech&logoColor=white" />
+</p>
+
+---
+
+## 📚 Currently Learning
+
+- Python Programming
+- C Programming
+- Arduino
+- Electronics Fundamentals
+- Artificial Intelligence Fundamentals
 
 ---
 
@@ -67,7 +77,13 @@ I am currently developing my technical skills and looking forward to gaining mor
 
 <p align="center">
   <a href="mailto:souilahlokmane16@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Lokmane%20Souilah-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="mailto:souilahlokmane16@gmail.com">
+    souilahlokmane16@gmail.com
   </a>
 </p>
 
@@ -78,5 +94,5 @@ I am currently developing my technical skills and looking forward to gaining mor
 </h3>
 
 <p align="center">
-  Thank you for visiting my profile!
-</p># souilahlokmane16-dev-
+  Thank you for visiting my GitHub profile!
+</p>
